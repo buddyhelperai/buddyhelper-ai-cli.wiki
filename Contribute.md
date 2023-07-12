@@ -5,3 +5,5 @@ To get started, simply visit our GitHub project page at [https://github.com/budd
 Contributing to **Buddy Helper AI** not only improves the software for everyone but also gives you the opportunity to work on a real-world project.
 
 We thank you in advance for your contributions and look forward to collaborating with you!
+
+https://github.com/buddyhelperai/chat-with-documents/issues
